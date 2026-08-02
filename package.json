@@ -1,0 +1,26 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "---",
+  "main": "intro.js",
+  "scripts": {
+    "start":"node dist/index.js",
+    "dev": "npx tsc"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PiyushShukla9140/Typescript-Deep-Learn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PiyushShukla9140/Typescript-Deep-Learn/issues"
+  },
+  "homepage": "https://github.com/PiyushShukla9140/Typescript-Deep-Learn#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
